@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- SHPDK Logo Placeholder -->
+  <rect width="100" height="100" fill="#8B4513" rx="10"/>
+  <path d="M30 20 L30 80 L35 80 L35 52 L50 72 L65 52 L65 80 L70 80 L70 20 L65 20 L50 45 L35 20 Z" fill="#D4AF37"/>
+  <circle cx="50" cy="50" r="25" fill="none" stroke="#FAF8F3" stroke-width="2"/>
+  <text x="50" y="92" font-family="Arial, sans-serif" font-size="10" fill="#FAF8F3" text-anchor="middle" font-weight="bold">SHPDK</text>
+</svg>

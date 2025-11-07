@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Konventa e Tetë e Industrisë së Drurit të Kosovës 2025 - Hotel Emerald, Prishtinë. Bashkohuni me profesionistët dhe liderët e industrisë së drurit.">
+    <meta name="keywords" content="SHPDK, industria e drurit, Kosovë, konventë, mobilje, druri">
+    <meta name="author" content="SHPDK - Shoqata e Përpunuesve të Drurit të Kosovës">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Konventa e Tetë e Industrisë së Drurit të Kosovës 2025">
+    <meta property="og:description" content="26 Nëntor 2025, Hotel Emerald, Prishtinë - Bashkohuni me profesionistët e industrisë së drurit">
+    <meta property="og:url" content="https://kosovowood.org">
+    
+    <title>Konventa e Tetë e Industrisë së Drurit 2025 | SHPDK</title>
+    
+    <!-- Favicon (placeholder) -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ========================================
+         NAVIGATION BAR
+         Easy to edit: Change logo, links, or add items
+    ========================================= -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- Logo -->
+                <a href="https://kosovowood.org" class="logo">
+                    <img src="assets/logo-placeholder.svg" alt="SHPDK Logo" class="logo-img">
+                    <span class="logo-text">SHPDK</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#hero" class="nav-link" data-en="Home" data-sq="Ballina">Ballina</a></li>
+                    <li><a href="#about" class="nav-link" data-en="About" data-sq="Rreth">Rreth</a></li>
+                    <li><a href="#agenda" class="nav-link" data-en="Agenda" data-sq="Agjenda">Agjenda</a></li>
+                    <li><a href="#speakers" class="nav-link" data-en="Speakers" data-sq="Folës">Folës</a></li>
+                    <li><a href="#partners" class="nav-link" data-en="Partners" data-sq="Partnerët">Partnerët</a></li>
+                    <li><a href="#register" class="btn btn-primary btn-sm" data-en="Register Now" data-sq="Regjistrohu">Regjistrohu</a></li>
+                </ul>
+                
+                <!-- Language Toggle -->
+                <div class="lang-toggle">
+                    <button class="lang-btn active" data-lang="sq">SQ</button>
+                    <span class="lang-separator">|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         HERO SECTION
+         Edit: Title, date, location, button links
+    ========================================= -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <!-- Placeholder background image - replace with your image -->
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <!-- Edition Badge -->
+                <div class="edition-badge" data-en="8th Edition" data-sq="Edicioni i Tetë">
+                    Edicioni i Tetë
+                </div>
+                
+                <!-- Main Title -->
+                <h1 class="hero-title" data-en="Kosovo Wood Industry Convention 2025" data-sq="Konventa e Industrisë së Drurit të Kosovës 2025">
+                    Konventa e Industrisë së Drurit të Kosovës 2025
+                </h1>
+                
+                <!-- Event Details -->
+                <div class="event-details">
+                    <div class="event-detail">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>26 Nëntor 2025</span>
+                    </div>
+                    <div class="event-detail">
+                        <i class="fas fa-clock"></i>
+                        <span>09:30 - 17:00</span>
+                    </div>
+                    <div class="event-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Hotel Emerald, Prishtinë</span>
+                    </div>
+                </div>
+                
+                <!-- Countdown Timer -->
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="days">00</span>
+                        <span class="countdown-label" data-en="Days" data-sq="Ditë">Ditë</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="hours">00</span>
+                        <span class="countdown-label" data-en="Hours" data-sq="Orë">Orë</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="minutes">00</span>
+                        <span class="countdown-label" data-en="Minutes" data-sq="Minuta">Minuta</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="seconds">00</span>
+                        <span class="countdown-label" data-en="Seconds" data-sq="Sekonda">Sekonda</span>
+                    </div>
+                </div>
+                
+                <!-- CTA Buttons -->
+                <div class="hero-cta">
+                    <a href="#register-form" class="btn btn-primary btn-lg" data-en="Register Now" data-sq="Regjistrohu Tani">
+                        <i class="fas fa-ticket-alt"></i> Regjistrohu Tani
+                    </a>
+                    <a href="https://kosovowood.org" class="btn btn-secondary btn-lg" data-en="Visit Homepage" data-sq="Faqja Kryesore">
+                        <i class="fas fa-home"></i> Faqja Kryesore
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ========================================
+         ABOUT LAST CONVENTION SECTION
+         Edit: Video embed URL, stats numbers
+    ========================================= -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="About the Last Convention" data-sq="Rreth Konventës së Fundit">
+                    Rreth Konventës së Fundit
+                </h2>
+                <p class="section-subtitle" data-en="Highlights from our 7th edition" data-sq="Pikat kryesore nga edicioni i shtatë">
+                    Pikat kryesore nga edicioni i shtatë
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <!-- Video Section -->
+                <div class="video-container">
+                    <!-- Replace with your Facebook video embed code -->
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p data-en="Video from Last Convention" data-sq="Video nga Konventa e Fundit">
+                            Video nga Konventa e Fundit
+                        </p>
+                        <!-- Example Facebook embed (replace with your actual embed code):
+                        <iframe src="https://www.facebook.com/plugins/video.php?href=YOUR_VIDEO_URL" 
+                                width="100%" height="100%" style="border:none;overflow:hidden" 
+                                scrolling="no" frameborder="0" allowfullscreen="true">
+                        </iframe>
+                        -->
+                    </div>
+                </div>
+                
+                <!-- Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-number">250+</div>
+                        <div class="stat-label" data-en="Participants" data-sq="Pjesëmarrës">Pjesëmarrës</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="stat-number">15</div>
+                        <div class="stat-label" data-en="Expert Speakers" data-sq="Folës Ekspertë">Folës Ekspertë</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label" data-en="Exhibitors" data-sq="Ekspozues">Ekspozues</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label" data-en="Business Connections" data-sq="Lidhje Biznesi">Lidhje Biznesi</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         EXECUTIVE DIRECTOR SECTION
+         Edit: Image, quote text, name
+    ========================================= -->
+    <section class="director-section">
+        <div class="container">
+            <div class="director-content">
+                <div class="director-image">
+                    <!-- Replace with actual photo -->
+                    <img src="assets/director-placeholder.jpg" alt="Arieta Pozhegu">
+                    <div class="director-badge">
+                        <span data-en="Executive Director" data-sq="Drejtore Ekzekutive">Drejtore Ekzekutive</span>
+                    </div>
+                </div>
+                
+                <div class="director-quote">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <blockquote>
+                        <p data-en="Kosovo woodworks crafted with creativity, bringing the beauty of nature into your home!" 
+                           data-sq="Punime druri kosovare të punuara me kreativitet, duke sjellë bukurinë e natyrës në shtëpinë tuaj!">
+                            Punime druri kosovare të punuara me kreativitet, duke sjellë bukurinë e natyrës në shtëpinë tuaj!
+                        </p>
+                    </blockquote>
+                    <cite>
+                        <strong>Arieta Pozhegu</strong>
+                        <span data-en="Executive Director, SHPDK" data-sq="Drejtore Ekzekutive, SHPDK">Drejtore Ekzekutive, SHPDK</span>
+                    </cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         OBJECTIVES / THEMATIC SESSIONS
+         Edit: Add/remove cards, change text
+    ========================================= -->
+    <section class="objectives-section" id="objectives">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Convention Objectives" data-sq="Objektivat e Konventës">
+                    Objektivat e Konventës
+                </h2>
+                <p class="section-subtitle" data-en="Key focus areas for 2025" data-sq="Fushat kryesore për vitin 2025">
+                    Fushat kryesore për vitin 2025
+                </p>
+            </div>
+            
+            <div class="objectives-grid">
+                <!-- Innovation Card -->
+                <div class="objective-card">
+                    <div class="objective-icon" style="background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 data-en="Innovation & Technology" data-sq="Inovacioni & Teknologjia">Inovacioni & Teknologjia</h3>
+                    <p data-en="Exploring cutting-edge technologies and innovative practices in wood processing and furniture manufacturing."
+                       data-sq="Eksplorimi i teknologjive të reja dhe praktikave inovative në përpunimin e drurit dhe prodhimin e mobiljeve.">
+                        Eksplorimi i teknologjive të reja dhe praktikave inovative në përpunimin e drurit dhe prodhimin e mobiljeve.
+                    </p>
+                </div>
+                
+                <!-- Workforce Card -->
+                <div class="objective-card">
+                    <div class="objective-icon" style="background: linear-gradient(135deg, #CD853F 0%, #DEB887 100%);">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3 data-en="Workforce Development" data-sq="Zhvillimi i Fuqisë Punëtore">Zhvillimi i Fuqisë Punëtore</h3>
+                    <p data-en="Addressing skills gaps and promoting professional training programs for the next generation."
+                       data-sq="Adresimi i mungesës së aftësive dhe promovimi i programeve të trajnimit profesional për gjeneratën e ardhshme.">
+                        Adresimi i mungesës së aftësive dhe promovimi i programeve të trajnimit profesional për gjeneratën e ardhshme.
+                    </p>
+                </div>
+                
+                <!-- Sustainability Card -->
+                <div class="objective-card">
+                    <div class="objective-icon" style="background: linear-gradient(135deg, #228B22 0%, #32CD32 100%);">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 data-en="Sustainability" data-sq="Qëndrueshmëria">Qëndrueshmëria</h3>
+                    <p data-en="Promoting sustainable forestry practices and environmentally responsible production methods."
+                       data-sq="Promovimi i praktikave të qëndrueshme të pylltarisë dhe metodave të prodhimit të përgjegjshme ndaj mjedisit.">
+                        Promovimi i praktikave të qëndrueshme të pylltarisë dhe metodave të prodhimit të përgjegjshme ndaj mjedisit.
+                    </p>
+                </div>
+                
+                <!-- Export Card -->
+                <div class="objective-card">
+                    <div class="objective-icon" style="background: linear-gradient(135deg, #4169E1 0%, #6495ED 100%);">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 data-en="Export & Markets" data-sq="Eksporti & Tregjet">Eksporti & Tregjet</h3>
+                    <p data-en="Expanding export opportunities and connecting Kosovo producers with international markets."
+                       data-sq="Zgjerimi i mundësive të eksportit dhe lidhja e prodhuesve kosovarë me tregjet ndërkombëtare.">
+                        Zgjerimi i mundësive të eksportit dhe lidhja e prodhuesve kosovarë me tregjet ndërkombëtare.
+                    </p>
+                </div>
+                
+                <!-- Partnerships Card -->
+                <div class="objective-card">
+                    <div class="objective-icon" style="background: linear-gradient(135deg, #FF8C00 0%, #FFA500 100%);">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 data-en="Strategic Partnerships" data-sq="Partneritetet Strategjike">Partneritetet Strategjike</h3>
+                    <p data-en="Building collaborative relationships between industry, government, and development partners."
+                       data-sq="Ndërtimi i marrëdhënieve bashkëpunuese mes industrisë, qeverisë dhe partnerëve zhvillimore.">
+                        Ndërtimi i marrëdhënieve bashkëpunuese mes industrisë, qeverisë dhe partnerëve zhvillimore.
+                    </p>
+                </div>
+                
+                <!-- Academia Card -->
+                <div class="objective-card">
+                    <div class="objective-icon" style="background: linear-gradient(135deg, #8B008B 0%, #9932CC 100%);">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 data-en="Industry-Academia Link" data-sq="Lidhja Industri-Akademi">Lidhja Industri-Akademi</h3>
+                    <p data-en="Strengthening cooperation between educational institutions and the wood industry sector."
+                       data-sq="Forcimi i bashkëpunimit mes institucioneve arsimore dhe sektorit të industrisë së drurit.">
+                        Forcimi i bashkëpunimit mes institucioneve arsimore dhe sektorit të industrisë së drurit.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         AGENDA SECTION
+         Edit: Times, session names, descriptions
+    ========================================= -->
+    <section class="agenda-section" id="agenda">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Event Agenda" data-sq="Agjenda e Eventit">Agjenda e Eventit</h2>
+                <p class="section-subtitle" data-en="Full day schedule - November 26, 2025" data-sq="Programi i plotë ditor - 26 Nëntor 2025">
+                    Programi i plotë ditor - 26 Nëntor 2025
+                </p>
+            </div>
+            
+            <div class="agenda-timeline">
+                <!-- Morning Session -->
+                <div class="agenda-item">
+                    <div class="agenda-time">09:30</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Registration & Coffee" data-sq="Regjistrimi & Kafe">Regjistrimi & Kafe</h3>
+                        <p data-en="Welcome reception and participant registration" data-sq="Pritje mirëseardhjeje dhe regjistrimi i pjesëmarrësve">
+                            Pritje mirëseardhjeje dhe regjistrimi i pjesëmarrësve
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="agenda-item">
+                    <div class="agenda-time">10:00</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Opening Ceremony" data-sq="Ceremonia Hapëse">Ceremonia Hapëse</h3>
+                        <p data-en="Welcome addresses from SHPDK leadership and government representatives" 
+                           data-sq="Fjalime mirëseardhje nga drejtësia e SHPDK-së dhe përfaqësuesit qeveritarë">
+                            Fjalime mirëseardhje nga drejtësia e SHPDK-së dhe përfaqësuesit qeveritarë
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="agenda-item">
+                    <div class="agenda-time">10:30</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Keynote: Future of Wood Industry" data-sq="Fjalimi Kryesor: E Ardhmja e Industrisë së Drurit">
+                            Fjalimi Kryesor: E Ardhmja e Industrisë së Drurit
+                        </h3>
+                        <p data-en="Vision and strategic direction for Kosovo's wood sector" 
+                           data-sq="Vizioni dhe drejtimi strategjik për sektorin e drurit të Kosovës">
+                            Vizioni dhe drejtimi strategjik për sektorin e drurit të Kosovës
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="agenda-item">
+                    <div class="agenda-time">11:15</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Panel: Innovation & Technology" data-sq="Panel: Inovacioni & Teknologjia">
+                            Panel: Inovacioni & Teknologjia
+                        </h3>
+                        <p data-en="Modern machinery, automation, and digital transformation in wood processing" 
+                           data-sq="Makineria moderne, automatizimi dhe transformimi digjital në përpunimin e drurit">
+                            Makineria moderne, automatizimi dhe transformimi digjital në përpunimin e drurit
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="agenda-item">
+                    <div class="agenda-time">12:15</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Lunch Break" data-sq="Pushimi i Drekës">Pushimi i Drekës</h3>
+                        <p data-en="Networking lunch with exhibitor showcase" data-sq="Drekë networking me ekspozitën e ekspozuesve">
+                            Drekë networking me ekspozitën e ekspozuesve
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Afternoon Session -->
+                <div class="agenda-item">
+                    <div class="agenda-time">13:30</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Workshop: Sustainable Practices" data-sq="Workshop: Praktikat e Qëndrueshme">
+                            Workshop: Praktikat e Qëndrueshme
+                        </h3>
+                        <p data-en="Environmental standards, certifications, and green manufacturing" 
+                           data-sq="Standardet mjedisore, certifikatat dhe prodhimi i gjelbër">
+                            Standardet mjedisore, certifikatat dhe prodhimi i gjelbër
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="agenda-item">
+                    <div class="agenda-time">14:30</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Panel: Export Opportunities" data-sq="Panel: Mundësitë e Eksportit">
+                            Panel: Mundësitë e Eksportit
+                        </h3>
+                        <p data-en="Market access, quality standards, and international partnerships" 
+                           data-sq="Qasja në treg, standardet e cilësisë dhe partneritetet ndërkombëtare">
+                            Qasja në treg, standardet e cilësisë dhe partneritetet ndërkombëtare
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="agenda-item">
+                    <div class="agenda-time">15:30</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Student Design Competition Awards" data-sq="Çmimet e Konkursit të Dizajnit për Studentë">
+                            Çmimet e Konkursit të Dizajnit për Studentë
+                        </h3>
+                        <p data-en="Recognition of young talent and innovative designs" 
+                           data-sq="Njohja e talenteve të reja dhe dizajneve inovative">
+                            Njohja e talenteve të reja dhe dizajneve inovative
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="agenda-item">
+                    <div class="agenda-time">16:15</div>
+                    <div class="agenda-content">
+                        <h3 data-en="Closing Remarks & Networking" data-sq="Fjalët Mbyllëse & Networking">
+                            Fjalët Mbyllëse & Networking
+                        </h3>
+                        <p data-en="Summary of key takeaways and informal networking session" 
+                           data-sq="Përmbledhja e pikave kryesore dhe sesioni i networking-ut informal">
+                            Përmbledhja e pikave kryesore dhe sesioni i networking-ut informal
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SPEAKERS SECTION
+         Edit: Replace with actual speaker photos & names
+    ========================================= -->
+    <section class="speakers-section" id="speakers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Featured Speakers" data-sq="Folësit Kryesorë">Folësit Kryesorë</h2>
+                <p class="section-subtitle" data-en="Industry experts and thought leaders" data-sq="Ekspertët e industrisë dhe liderët e mendimit">
+                    Ekspertët e industrisë dhe liderët e mendimit
+                </p>
+            </div>
+            
+            <div class="speakers-grid">
+                <!-- Speaker 1 -->
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="assets/speaker-1.jpg" alt="Speaker Name">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>Dr. John Doe</h3>
+                        <p class="speaker-title" data-en="Industry Expert" data-sq="Ekspert Industrie">Ekspert Industrie</p>
+                        <p class="speaker-company">Company Name</p>
+                    </div>
+                </div>
+                
+                <!-- Speaker 2 -->
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="assets/speaker-2.jpg" alt="Speaker Name">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>Jane Smith</h3>
+                        <p class="speaker-title" data-en="Technology Consultant" data-sq="Konsulente Teknologjie">Konsulente Teknologjie</p>
+                        <p class="speaker-company">Organization Name</p>
+                    </div>
+                </div>
+                
+                <!-- Speaker 3 -->
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="assets/speaker-3.jpg" alt="Speaker Name">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>Michael Johnson</h3>
+                        <p class="speaker-title" data-en="Sustainability Expert" data-sq="Ekspert Qëndrueshmërie">Ekspert Qëndrueshmërie</p>
+                        <p class="speaker-company">Environmental Agency</p>
+                    </div>
+                </div>
+                
+                <!-- Speaker 4 -->
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="assets/speaker-4.jpg" alt="Speaker Name">
+                        <div class="speaker-overlay">
+                            <div class="speaker-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>Sarah Williams</h3>
+                        <p class="speaker-title" data-en="Export Specialist" data-sq="Specialiste Eksporti">Specialiste Eksporti</p>
+                        <p class="speaker-company">Trade Ministry</p>
+                    </div>
+                </div>
+                
+                <!-- Add more speakers as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         STUDENT DESIGN COMPETITION
+         Edit: Description, images, deadlines
+    ========================================= -->
+    <section class="competition-section">
+        <div class="container">
+            <div class="competition-content">
+                <div class="competition-text">
+                    <h2 class="section-title" data-en="Student Design Competition" data-sq="Konkursi i Dizajnit për Studentë">
+                        Konkursi i Dizajnit për Studentë
+                    </h2>
+                    <p data-en="Calling all design and architecture students! Showcase your creativity and win exciting prizes."
+                       data-sq="Thirrje për të gjithë studentët e dizajnit dhe arkitekturës! Shfaqni kreativitetin tuaj dhe fitoni çmime të mahnitshme.">
+                        Thirrje për të gjithë studentët e dizajnit dhe arkitekturës! Shfaqni kreativitetin tuaj dhe fitoni çmime të mahnitshme.
+                    </p>
+                    
+                    <div class="competition-features">
+                        <div class="feature-item">
+                            <i class="fas fa-trophy"></i>
+                            <span data-en="Cash prizes up to €500" data-sq="Çmime në para deri në 500€">Çmime në para deri në 500€</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-briefcase"></i>
+                            <span data-en="Internship opportunities" data-sq="Mundësi praktike">Mundësi praktike</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-certificate"></i>
+                            <span data-en="Professional recognition" data-sq="Njohje profesionale">Njohje profesionale</span>
+                        </div>
+                    </div>
+                    
+                    <div class="competition-deadline">
+                        <strong data-en="Submission Deadline:" data-sq="Afati i Dorëzimit:">Afati i Dorëzimit:</strong>
+                        <span>20 Nëntor 2025</span>
+                    </div>
+                    
+                    <a href="#" class="btn btn-primary" data-en="Competition Details" data-sq="Detajet e Konkursit">
+                        <i class="fas fa-info-circle"></i> Detajet e Konkursit
+                    </a>
+                </div>
+                
+                <div class="competition-gallery">
+                    <!-- Placeholder images from previous competitions -->
+                    <div class="competition-image">
+                        <img src="assets/competition-1.jpg" alt="Student Design 1">
+                    </div>
+                    <div class="competition-image">
+                        <img src="assets/competition-2.jpg" alt="Student Design 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         GALLERY SECTION
+         Edit: Replace placeholder images with real photos
+    ========================================= -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Photo Gallery" data-sq="Galeria e Fotove">Galeria e Fotove</h2>
+                <p class="section-subtitle" data-en="Moments from previous conventions" data-sq="Momente nga konventat e kaluara">
+                    Momente nga konventat e kaluara
+                </p>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-1.jpg" alt="Convention Photo 1">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-2.jpg" alt="Convention Photo 2">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-3.jpg" alt="Convention Photo 3">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-4.jpg" alt="Convention Photo 4">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-5.jpg" alt="Convention Photo 5">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item">
+                    <img src="assets/gallery-6.jpg" alt="Convention Photo 6">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PARTNERS & SPONSORS SECTION
+         Edit: Add/remove partner logos and tiers
+    ========================================= -->
+    <section class="partners-section" id="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Partners & Sponsors" data-sq="Partnerët & Sponsorët">
+                    Partnerët & Sponsorët
+                </h2>
+                <p class="section-subtitle" data-en="Supporting the growth of Kosovo's wood industry" 
+                   data-sq="Mbështetja e rritjes së industrisë së drurit të Kosovës">
+                    Mbështetja e rritjes së industrisë së drurit të Kosovës
+                </p>
+            </div>
+            
+            <!-- Gold Sponsors -->
+            <div class="sponsor-tier">
+                <h3 class="tier-title gold" data-en="Gold Partners" data-sq="Partnerë Ari">Partnerë Ari</h3>
+                <div class="sponsors-grid gold-grid">
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-gold-1.png" alt="Gold Sponsor 1">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-gold-2.png" alt="Gold Sponsor 2">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Silver Sponsors -->
+            <div class="sponsor-tier">
+                <h3 class="tier-title silver" data-en="Silver Partners" data-sq="Partnerë Argjendi">Partnerë Argjendi</h3>
+                <div class="sponsors-grid silver-grid">
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-silver-1.png" alt="Silver Sponsor 1">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-silver-2.png" alt="Silver Sponsor 2">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-silver-3.png" alt="Silver Sponsor 3">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bronze Sponsors -->
+            <div class="sponsor-tier">
+                <h3 class="tier-title bronze" data-en="Bronze Partners" data-sq="Partnerë Bronzi">Partnerë Bronzi</h3>
+                <div class="sponsors-grid bronze-grid">
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-bronze-1.png" alt="Bronze Sponsor 1">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-bronze-2.png" alt="Bronze Sponsor 2">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-bronze-3.png" alt="Bronze Sponsor 3">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/sponsor-bronze-4.png" alt="Bronze Sponsor 4">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Academic Partners -->
+            <div class="sponsor-tier">
+                <h3 class="tier-title academic" data-en="Academic Partners" data-sq="Partnerë Akademikë">Partnerë Akademikë</h3>
+                <div class="sponsors-grid academic-grid">
+                    <div class="sponsor-logo">
+                        <img src="assets/partner-academic-1.png" alt="Academic Partner 1">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/partner-academic-2.png" alt="Academic Partner 2">
+                    </div>
+                    <div class="sponsor-logo">
+                        <img src="assets/partner-academic-3.png" alt="Academic Partner 3">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Partnership CTA -->
+            <div class="partnership-cta">
+                <h3 data-en="Interested in Partnering?" data-sq="Të Interesuar për Partneritet?">
+                    Të Interesuar për Partneritet?
+                </h3>
+                <p data-en="Join us in shaping the future of Kosovo's wood industry" 
+                   data-sq="Bashkohuni me ne në formësimin e së ardhmes së industrisë së drurit të Kosovës">
+                    Bashkohuni me ne në formësimin e së ardhmes së industrisë së drurit të Kosovës
+                </p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary" data-en="Become a Partner" data-sq="Bëhu Partner i SHPDK">
+                        <i class="fas fa-handshake"></i> Bëhu Partner i SHPDK
+                    </a>
+                    <a href="mailto:info@kosovowood.org" class="btn btn-secondary" data-en="Contact SHPDK" data-sq="Kontakto SHPDK">
+                        <i class="fas fa-envelope"></i> Kontakto SHPDK
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FINAL CTA / REGISTRATION SECTION
+         Edit: Form URL, text
+    ========================================= -->
+    <section class="final-cta-section" id="register">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-en="Don't Miss the 8th Convention!" data-sq="Mos e Humbisni Konventën e Tetë!">
+                    Mos e Humbisni Konventën e Tetë!
+                </h2>
+                <p data-en="Register now and be part of the most important gathering of Kosovo's wood industry professionals." 
+                   data-sq="Regjistrohuni tani dhe bëhuni pjesë e tubimit më të rëndësishëm të profesionistëve të industrisë së drurit të Kosovës.">
+                    Regjistrohuni tani dhe bëhuni pjesë e tubimit më të rëndësishëm të profesionistëve të industrisë së drurit të Kosovës.
+                </p>
+                
+                <div class="cta-features">
+                    <div class="cta-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="Free Admission" data-sq="Hyrje Falas">Hyrje Falas</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="Networking Opportunities" data-sq="Mundësi Networking">Mundësi Networking</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="Expert Presentations" data-sq="Prezantime Eksperte">Prezantime Eksperte</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="Certificate of Participation" data-sq="Certifikatë Pjesëmarrjeje">Certifikatë Pjesëmarrjeje</span>
+                    </div>
+                </div>
+                
+                <div class="cta-buttons" id="register-form">
+                    <!-- Replace with your actual Google/Microsoft Form URL -->
+                    <a href="https://forms.google.com/YOUR_FORM_ID" target="_blank" class="btn btn-primary btn-lg pulse" 
+                       data-en="Register Now - It's Free!" data-sq="Regjistrohu Tani - Falas!">
+                        <i class="fas fa-user-plus"></i> Regjistrohu Tani - Falas!
+                    </a>
+                    <a href="https://kosovowood.org" class="btn btn-secondary btn-lg" 
+                       data-en="Learn More" data-sq="Mëso Më Shumë">
+                        <i class="fas fa-info-circle"></i> Mëso Më Shumë
+                    </a>
+                </div>
+                
+                <p class="cta-note" data-en="Limited seats available. Register early to secure your spot!" 
+                   data-sq="Vende të kufizuara. Regjistrohuni herët për të siguruar vendin tuaj!">
+                    <i class="fas fa-exclamation-circle"></i> Vende të kufizuara. Regjistrohuni herët për të siguruar vendin tuaj!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         Edit: Contact info, social links
+    ========================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Column -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="assets/logo-placeholder.svg" alt="SHPDK Logo">
+                        <span>SHPDK</span>
+                    </div>
+                    <p data-en="Association of Wood Processors of Kosovo - Promoting excellence in the wood industry since 2010." 
+                       data-sq="Shoqata e Përpunuesve të Drurit të Kosovës - Promovimi i përsosmërisë në industrinë e drurit që nga viti 2010.">
+                        Shoqata e Përpunuesve të Drurit të Kosovës - Promovimi i përsosmërisë në industrinë e drurit që nga viti 2010.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h4 data-en="Quick Links" data-sq="Lidhje të Shpejta">Lidhje të Shpejta</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://kosovowood.org" data-en="Homepage" data-sq="Faqja Kryesore">Faqja Kryesore</a></li>
+                        <li><a href="#about" data-en="About Convention" data-sq="Rreth Konventës">Rreth Konventës</a></li>
+                        <li><a href="#agenda" data-en="Agenda" data-sq="Agjenda">Agjenda</a></li>
+                        <li><a href="#speakers" data-en="Speakers" data-sq="Folësit">Folësit</a></li>
+                        <li><a href="#partners" data-en="Partners" data-sq="Partnerët">Partnerët</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-column">
+                    <h4 data-en="Contact Us" data-sq="Na Kontaktoni">Na Kontaktoni</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Prishtinë, Kosovë</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+383 XX XXX XXX</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@kosovowood.org</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-globe"></i>
+                            <span>www.kosovowood.org</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Event Info -->
+                <div class="footer-column">
+                    <h4 data-en="Event Details" data-sq="Detajet e Eventit">Detajet e Eventit</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-calendar"></i>
+                            <span>26 Nëntor 2025</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>09:30 - 17:00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-building"></i>
+                            <span>Hotel Emerald</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-pin"></i>
+                            <span>Prishtinë, Kosovë</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 SHPDK - <span data-en="All Rights Reserved" data-sq="Të Gjitha të Drejtat e Rezervuara">Të Gjitha të Drejtat e Rezervuara</span></p>
+                <p class="footer-credit">
+                    <span data-en="Designed with" data-sq="Dizajnuar me">Dizajnuar me</span> 
+                    <i class="fas fa-heart"></i> 
+                    <span data-en="for Kosovo's Wood Industry" data-sq="për Industrinë e Drurit të Kosovës">për Industrinë e Drurit të Kosovës</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
